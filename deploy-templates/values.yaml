@@ -46,7 +46,7 @@ service:
   type: ClusterIP
   port: 8080
 ingress:
-  enabled: false
+  enabled: true
   dnsWildcard: development.krci-dev.cloudmentor.academy
   className: ""
   annotations: {}

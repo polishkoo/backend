@@ -69,6 +69,16 @@ def health_check():
     })
 
 
+@app.route('/api/hello ')
+def hello_world(record_id):
+    """Return Hello, World message."""
+    return jsonify({
+        'status': 'OK',
+        'message': 'Hello, KubeRocketCI!',
+        'timestamp': datetime.now(timezone.utc).isoformat()
+    })
+
+
 @app.route('/api/records/<int:record_id>', methods=['PUT'])
 def update_record(record_id):
     """Update record by ID."""
