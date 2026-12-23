@@ -70,7 +70,7 @@ def health_check():
 
 
 @app.route('/api/hello')
-def hello_world(record_id):
+def hello_world():
     """Return Hello, World message."""
     return jsonify({
         'status': 'OK',
